@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIM Weight Calculator | CL Packaging</title>
+<link rel="stylesheet" href="dim-style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="container">
+  <h1>📦 DIM Weight Calculator</h1>
+  <p class="subtitle">Check if you'll be charged for volumetric or actual weight and estimate shipping cost</p>
+
+  <div class="input-card">
+    <h3>Enter Package Details</h3>
+
+    <label><i class="fa fa-ruler-horizontal"></i> Length (cm)</label>
+    <input type="number" id="length" placeholder="e.g. 40">
+
+    <label><i class="fa fa-ruler-vertical"></i> Width (cm)</label>
+    <input type="number" id="width" placeholder="e.g. 30">
+
+    <label><i class="fa fa-arrows-up-down-left-right"></i> Height (cm)</label>
+    <input type="number" id="height" placeholder="e.g. 20">
+
+    <label><i class="fa fa-weight-scale"></i> Actual Weight (kg)</label>
+    <input type="number" id="weight" placeholder="e.g. 2.5">
+
+    <label><i class="fa fa-cog"></i> DIM Factor</label>
+    <select id="dimFactor">
+      <option value="6000">6000 (Air Freight)</option>
+      <option value="5000" selected>5000 (Courier)</option>
+      <option value="4000">4000 (eCommerce)</option>
+    </select>
+
+    <label><i class="fa fa-dollar-sign"></i> Shipping Rate ($ per kg)</label>
+    <input type="number" id="rate" placeholder="e.g. 3.50">
+
+    <button id="calculateBtn"><i class="fa fa-calculator"></i> Calculate</button>
+  </div>
+
+  <div class="results-card" id="dim-result" style="display:none;">
+    <div class="weight-bars">
+    <div class="bar-group">
+        <div class="bar-title">Actual Weight</div>
+        <div class="bar-track">
+        <div class="bar-fill actual" id="actualBar"></div>
+        </div>
+    </div>
+
+    <div class="bar-group">
+        <div class="bar-title">Volumetric Weight</div>
+        <div class="bar-track">
+        <div class="bar-fill volumetric" id="volBar"></div>
+        </div>
+    </div>
+    </div>
+    <div class="result-text" id="resultText"></div>
+  </div>
+</div>
+
+<script src="dim-insight.js"></script>
+</body>
+</html>
