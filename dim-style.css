@@ -210,6 +210,44 @@ button#calculateBtn:hover {
   font-weight: 600;
 }
 
+.cta-section {
+    margin-top: 40px;
+    padding: 28px;
+    background: #f7f9fb;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e4e7eb;
+}
+
+.cta-section h3 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.cta-section p {
+    margin-bottom: 18px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 22px;
+    background: whitesmoke;
+    color: #314141;
+    border: solid ;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+    background: #314141;
+    color: whitesmoke;
+    transform: translateY(-2px);
+}
+
 /* ===============================
    Mobile Layout
 =================================*/
@@ -223,4 +261,15 @@ button#calculateBtn:hover {
   .results-card {
     padding: 22px;
   }
+}
+
+@media (max-width: 600px) {
+
+.cta-section {
+    padding: 22px;
+}
+
+.cta-button {
+    width: 100%;
+}
 }
